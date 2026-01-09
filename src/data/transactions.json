@@ -1,0 +1,126 @@
+{
+  "cardLimit": 1500,
+  "cardBalance": 17.30,
+  "transactions": [
+    {
+      "id": 1,
+      "type": "credit",
+      "name": "Apple",
+      "description": "Card Number Used",
+      "amount": 14.06,
+      "date": "2026-01-08",
+      "pending": true,
+      "authorizedUser": "Diana",
+      "icon": "apple",
+      "pointsPercent": 3
+    },
+    {
+      "id": 2,
+      "type": "payment",
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National Association",
+      "amount": 174.00,
+      "date": "2026-01-07",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "credit-card",
+      "pointsPercent": null
+    },
+    {
+      "id": 3,
+      "type": "credit",
+      "name": "Apple",
+      "description": "Card Number Used",
+      "amount": 3.24,
+      "date": "2026-01-07",
+      "pending": false,
+      "authorizedUser": "Diana",
+      "icon": "apple",
+      "pointsPercent": 3
+    },
+    {
+      "id": 4,
+      "type": "payment",
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National Association",
+      "amount": 99.71,
+      "date": "2026-01-04",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "credit-card",
+      "pointsPercent": null
+    },
+    {
+      "id": 5,
+      "type": "payment",
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National Association",
+      "amount": 73.58,
+      "date": "2026-01-06",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "credit-card",
+      "pointsPercent": null
+    },
+    {
+      "id": 6,
+      "type": "credit",
+      "name": "IKEA",
+      "description": "Round Rock, TX",
+      "amount": 21.61,
+      "date": "2025-10-01",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "store",
+      "pointsPercent": 2
+    },
+    {
+      "id": 7,
+      "type": "credit",
+      "name": "Target",
+      "description": "Cedar Park, TX",
+      "amount": 73.58,
+      "date": "2025-10-02",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "bullseye",
+      "pointsPercent": 2
+    },
+    {
+      "id": 8,
+      "type": "credit",
+      "name": "Amazon",
+      "description": "Online Purchase",
+      "amount": 45.99,
+      "date": "2025-09-28",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "box",
+      "pointsPercent": 1
+    },
+    {
+      "id": 9,
+      "type": "credit",
+      "name": "Starbucks",
+      "description": "Austin, TX",
+      "amount": 8.45,
+      "date": "2025-09-25",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "mug-hot",
+      "pointsPercent": 2
+    },
+    {
+      "id": 10,
+      "type": "credit",
+      "name": "Airalo",
+      "description": "Online Purchase",
+      "amount": 7.50,
+      "date": "2025-05-26",
+      "pending": false,
+      "authorizedUser": null,
+      "icon": "sim-card",
+      "pointsPercent": 1
+    }
+  ]
+}
